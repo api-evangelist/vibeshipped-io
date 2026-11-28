@@ -1,4 +1,4 @@
-# vibeshipped-io
+# Vibe Shipped
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vibeshipped-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vibeshipped.io/
+Vibe Shipped operates a curated daily directory of real applications built with AI coding tools. It aggregates publicly sourced data on 193 apps, detailing the AI tool used, revenue claims, and links to original sources. The platform offers a free, no‑auth API and MCP server for developers to query the dataset, along with documentation, pricing comparisons, and best‑of lists. It also provides a newsletter, submission portal, and transparent privacy policy.
+
+**Areas:** AI · Directory · Data · Marketplace · OpenAPI
+
+## Vibe Shipped on APIs.io
+
+Everything profiled for Vibe Shipped is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vibeshipped-io/](https://apis.io/providers/vibeshipped-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Vibe Shipped Agent Tools API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-agent-tools-api/) — The Agent Tools API from Vibe Shipped — 1 operation(s) for agent tools.
+- [Vibe Shipped Apps API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-apps-api/) — The Apps API from Vibe Shipped — 2 operation(s) for apps.
+- [Vibe Shipped Ard API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-ard-api/) — The Ard API from Vibe Shipped — 3 operation(s) for ard.
+- [Vibe Shipped Ask API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-ask-api/) — The Ask API from Vibe Shipped — 1 operation(s) for ask.
+- [Vibe Shipped Changes API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-changes-api/) — The Changes API from Vibe Shipped — 1 operation(s) for changes.
+- [Vibe Shipped Data API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-data-api/) — The Data API from Vibe Shipped — 1 operation(s) for data.
+- [Vibe Shipped Directory API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-directory-api/) — The Directory API from Vibe Shipped — 4 operation(s) for directory.
+- [Vibe Shipped Harnesses API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-harnesses-api/) — The Harnesses API from Vibe Shipped — 2 operation(s) for harnesses.
+- [Vibe Shipped Tools API](https://apis.io/apis/vibeshipped-io/vibeshipped-io-tools-api/) — The Tools API from Vibe Shipped — 1 operation(s) for tools.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vibe Shipped Agentic Access](https://apis.io/agentic-access/vibeshipped-io/vibeshipped-io-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [App](https://apis.io/schemas/vibeshipped-io/vibeshipped-io-app/)
+- [Change](https://apis.io/schemas/vibeshipped-io/vibeshipped-io-change/)
+- [Harness](https://apis.io/schemas/vibeshipped-io/vibeshipped-io-harness/)
+- [Tool](https://apis.io/schemas/vibeshipped-io/vibeshipped-io-tool/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vibeshipped Io Context](https://apis.io/jsonld/vibeshipped-io/vibeshipped-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vibe Shipped API Rules](https://apis.io/rules/vibeshipped-io/vibeshipped-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vibe Shipped Authentication](https://apis.io/security/vibeshipped-io/vibeshipped-io-authentication/)
+- [Vibe Shipped Domain Security](https://apis.io/security/vibeshipped-io/vibeshipped-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vibeshipped.io/)
+- [Documentation](https://vibeshipped.io/developers)
+- [Getting started](https://vibeshipped.io/agents#hermes)
+- [API reference](https://vibeshipped.io/openapi.json)
+- [Sign up](https://vibeshipped.io/directory/mcp-servers/register)
+- [Changelog](https://vibeshipped.io/directory/mcp-servers/releases)
+- [Security](https://vibeshipped.io/directory/category/security)
+- [Terms of service](https://vibeshipped.io/terms)
+- [Privacy policy](https://vibeshipped.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.7** — developing · rubric 0.27.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.7 |
+| Contract quality | 51.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 34.2 |
+
+**Agent readiness 48.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vibeshipped-io/](https://apis.io/providers/vibeshipped-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vibe Shipped: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vibeshipped-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
